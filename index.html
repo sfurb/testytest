@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serenity Furbert — Digital Media Portfolio</title>
+  
+  <!-- Premium Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Required for displaying .glb 3D models -->
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+
+<body>
+  <!-- ========== NAVIGATION ========== -->
+  <header class="site-header">
+    <a class="logo" href="#top">Serenity Furbert</a>
+
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#works">Works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ========== LANDING / HERO ========== -->
+    <section class="hero" id="home">
+      <p class="hero__label">Digital Media · Spring 2026</p>
+      <h1 class="hero__title">Serenity Furbert</h1>
+      <p class="hero__course">Portfolio — Digital Media Class</p>
+      <p class="hero__intro">
+        I work across image, video, and interactive media. This site collects selected
+        projects from my digital media class — experiments in form, narrative, and technology.
+      </p>
+      <a class="hero__cta" href="#works">View works</a>
+    </section>
+
+    <!-- ========== WORKS GRID ========== -->
+    <section class="section" id="works">
+      <header class="section__header">
+        <h2>Works</h2>
+        <p>Selected class projects. Click a card to read more.</p>
+      </header>
+
+      <div class="works-grid">
+        <!-- PROJECT 1 -->
+        <article class="project-card">
+          <button
+            type="button"
+            class="project-card__open"
+            data-title="The Dream Land"
+            data-medium="Large Format Print"
+            data-dimensions="11x15 inches"
+            data-date="February 2026"
+            data-short="I gathered all different types of mail I received and made them into one document. The source material include: coupons, Marlboro advertising, medical prescriptions, and bank letters."
+            data-tools="Scanned the documents, edited in Adobe Illustrator and Adobe Photoshop."
+            data-explore="I was trying to show the background of what it is to study in the United States, and exploring the myth of the American Dream and what it entails."
+          >
+            <div class="project-card__image-container">
+              <img
+                class="project-card__image"
+                src="assets/images/Project-1_DreamLand.jpg"
+                alt="The Dream Land project image"
+                onerror="this.style.display='none'; this.parentNode.classList.add('placeholder-fallback');"
+              />
+              <div class="project-card__image-fallback">The Dream Land</div>
+            </div>
+          </button>
+
+          <div class="project-card__body">
+            <h3>The Dream Land</h3>
+            <p class="project-card__meta">Large Format Print · 2026</p>
+            <p class="project-card__desc">
+              Collaged different pieces of received mail into one printed document about studying in the United States.
+            </p>
+          </div>
+        </article>
+
+        <!-- PROJECT 2 — THE GRAVE DIGGER WITH .GLB MODEL -->
+        <article class="project-card">
+          <button
+            type="button"
+            class="project-card__open"
+            data-title="The Grave Digger"
+            data-medium="Initially clay, then sculpted and set in an environment in Blender"
+            data-date="April 2026"
+            data-short="From a conversation between Maldoror – main character eponym of the book – and a Grave Digger in the fifth Chant. Facing the main character, the Grave Digger appeared to have reversed his position. He becomes himself the corpse he digs for, but here he tries to escape his condition of grave digger."
+            data-tools="I first sculpted the gravedigger in clay, then I used AI to generate a base model of my sculpture in 3D, that I then continued sculpting in Blender. I immersed my sculpture in a graveyard environment, and lit the scene accordingly."
+            data-explore="I wanted to see my initial sculpture in an environment that corresponded to the image I had in mind, and to work around the image further by turning it into an animated sequence."
+            data-model="assets/models/Project-2_TheGravedigger.glb"
+            data-poster="assets/images/Project-2_TheGraveDigger.png"
+          >
+            <div class="project-card__image-container">
+              <img
+                class="project-card__image"
+                src="assets/images/Project-2_TheGravedigger.png"
+                alt="The Grave Digger project image"
+                onerror="this.style.display='none'; this.parentNode.classList.add('placeholder-fallback');"
+              />
+              <div class="project-card__image-fallback">The Grave Digger (3D)</div>
+            </div>
+          </button>
+
+          <div class="project-card__body">
+            <h3>The Grave Digger</h3>
+            <p class="project-card__meta">Clay / 3D · Blender · 2026</p>
+            <p class="project-card__desc">
+              A sculpture turned 3D scene exploring the Grave Digger's reversed position and condition.
+            </p>
+          </div>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="project-card">
+          <button
+            type="button"
+            class="project-card__open"
+            data-title="Processing Film"
+            data-medium="Video · Adobe Premiere Pro & After Effects"
+            data-date="2026"
+            data-short="Short film edited from old footage"
+            data-tools="I used Premiere Pro and After Effects to edit this short film."
+            data-explore="After coming back from a roadtrip across California, I sat to develop the film. It is always a ritual of remembrance as the memories from the setting reappear slowly while the roll bathes in the tank. But this time, the images were not the ones expected..."
+            data-video="https://www.youtube.com/embed/Nx9yxtE2BN0"
+          >
+            <div class="project-card__image-container">
+              <img
+                class="project-card__image"
+                src="assets/images/P3_thumbnail.png"
+                alt="Processing Film project image"
+                onerror="this.style.display='none'; this.parentNode.classList.add('placeholder-fallback');"
+              />
+              <div class="project-card__image-fallback">Processing Film (Video)</div>
+            </div>
+          </button>
+
+          <div class="project-card__body">
+            <h3>Processing Film</h3>
+            <p class="project-card__meta">Video · 2026</p>
+            <p class="project-card__desc">
+              Short film edited from old footage exploring memory and roadtrips.
+            </p>
+          </div>
+        </article>
+
+        <!-- PROJECT 4 — INTERACTIVE GAME -->
+        <article class="project-card">
+          <button
+            type="button"
+            class="project-card__open"
+            data-title="Neon Snake"
+            data-medium="Interactive Game"
+            data-date="May 2026"
+            data-short="An interactive canvas game styled in glowing rainbow colors, built entirely using native vanilla HTML5, CSS, and Javascript."
+            data-tools="Designed with Javascript Canvas API. Styled with glowing neon drop shadows and custom mobile swipe inputs."
+            data-explore="Created to explore custom animation loops, game state cycles, keyboard inputs, and responsive layout designs for direct browser interactions."
+            data-game="snake"
+          >
+            <div class="project-card__image-container">
+              <img
+                class="project-card__image"
+                src="background-doodle.jpg"
+                alt="Neon Snake game thumbnail"
+                style="object-position: center 30%;"
+              />
+              <div class="project-card__image-fallback">Neon Snake (Game)</div>
+            </div>
+          </button>
+
+          <div class="project-card__body">
+            <h3>Neon Snake</h3>
+            <p class="project-card__meta">Interactive Game · 2026</p>
+            <p class="project-card__desc">
+              Play a neon rainbow snake game directly in your browser. Features custom desktop controls and touch gestures.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact">
+      <header class="section__header">
+        <h2>Contact</h2>
+      </header>
+
+      <ul class="contact-list">
+        <li>
+          <span class="contact-list__label">Email</span>
+          <a href="mailto:serenityfurbert@proton.me">serenityfurbert@proton.me</a>
+        </li>
+        <li>
+          <span class="contact-list__label">GitHub</span>
+          <a href="https://github.com/serenityfurbert" target="_blank" rel="noopener noreferrer">github.com/serenityfurbert</a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Serenity Furbert. Designed with a premium Purple & Yellow aesthetic.</p>
+  </footer>
+
+  <!-- ========== PROJECT MODAL / LIGHTBOX ========== -->
+  <div class="project-modal" id="project-modal" hidden>
+    <div class="project-modal__overlay" data-close-modal></div>
+
+    <div class="project-modal__content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="project-modal__close" type="button" data-close-modal aria-label="Close modal">
+        &times;
+      </button>
+
+      <div id="modal-media"></div>
+
+      <div class="modal-info">
+        <h2 id="modal-title"></h2>
+        <p id="modal-meta"></p>
+        
+        <div class="modal-divider"></div>
+        
+        <p id="modal-short" class="modal-short-desc"></p>
+
+        <div class="modal-details-grid">
+          <div class="modal-detail-block">
+            <h3>Process & Tools</h3>
+            <p id="modal-tools"></p>
+          </div>
+
+          <div class="modal-detail-block">
+            <h3>Exploration</h3>
+            <p id="modal-explore"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== MODAL SCRIPT ========== -->
+  <script>
+    const projectButtons = document.querySelectorAll(".project-card__open");
+    const modal = document.querySelector("#project-modal");
+
+    const modalMedia = document.querySelector("#modal-media");
+    const modalTitle = document.querySelector("#modal-title");
+    const modalMeta = document.querySelector("#modal-meta");
+    const modalShort = document.querySelector("#modal-short");
+    const modalTools = document.querySelector("#modal-tools");
+    const modalExplore = document.querySelector("#modal-explore");
+
+    const closeModalButtons = document.querySelectorAll("[data-close-modal]");
+
+    projectButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const title = button.dataset.title || "";
+        const medium = button.dataset.medium || "";
+        const date = button.dataset.date || button.dataset.year || "";
+        const dimensions = button.dataset.dimensions || "";
+        const short = button.dataset.short || button.dataset.description || "";
+        const tools = button.dataset.tools || "";
+        const explore = button.dataset.explore || "";
+        const model = button.dataset.model || "";
+        const poster = button.dataset.poster || "";
+        const video = button.dataset.video || "";
+        const game = button.dataset.game || "";
+
+        modalTitle.textContent = title;
+
+        const metaParts = [medium, dimensions, date].filter(Boolean);
+        modalMeta.textContent = metaParts.join(" · ");
+
+        modalShort.textContent = short;
+        modalTools.textContent = tools;
+        modalExplore.textContent = explore;
+
+        modalMedia.innerHTML = "";
+
+        if (model) {
+          modalMedia.innerHTML = `
+            <model-viewer
+              src="${model}"
+              poster="${poster}"
+              alt="Interactive 3D model of ${title}"
+              camera-controls
+              auto-rotate
+              shadow-intensity="1"
+              exposure="1"
+              style="width: 100%; height: 480px; background: #0c0915; border-radius: 12px;">
+            </model-viewer>
+          `;
+        } else if (video && !video.includes("VIDEO_ID_HERE")) {
+          modalMedia.innerHTML = `
+            <iframe
+              src="${video}"
+              title="${title}"
+              allowfullscreen
+              style="width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px;">
+            </iframe>
+          `;
+        } else if (game === "snake") {
+          modalMedia.innerHTML = `
+            <div id="game-container" style="position: relative; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.25rem; background: #0c0915; border-radius: 16px; padding: 1.5rem; border: 1px solid rgba(250, 204, 21, 0.2);">
+              <div style="display: flex; justify-content: space-between; width: 100%; max-width: 320px; font-family: var(--font-heading); font-size: 1.1rem; color: var(--accent-yellow); font-weight: 600;">
+                <span>Score: <span id="game-score">0</span></span>
+                <span>High Score: <span id="game-highscore">0</span></span>
+              </div>
+              <canvas id="snake-canvas" width="320" height="320" style="background: #07030c; border: 2px solid var(--accent-purple); box-shadow: 0 0 15px rgba(168, 85, 247, 0.2); border-radius: 8px; width: 100%; max-width: 320px; aspect-ratio: 1/1; cursor: crosshair;"></canvas>
+              <div style="display: flex; gap: 1rem; width: 100%; max-width: 320px; justify-content: center;">
+                <button id="btn-start" style="width: 100%; padding: 0.6rem 1.5rem; background: linear-gradient(135deg, var(--accent-yellow), var(--accent-purple)); border: none; border-radius: 30px; color: #07030c; font-weight: 700; cursor: pointer; font-family: var(--font-heading); font-size: 0.9rem; transition: transform 0.2s; letter-spacing: 0.05em; text-transform: uppercase;">Start / Restart</button>
+              </div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); text-align: center;">
+                Keyboard: Arrow keys / WASD | Mobile: Swipe canvas to turn
+              </div>
+            </div>
+          `;
+          startSnakeGame();
+        } else {
+          const image = button.querySelector("img");
+          if (image && image.style.display !== 'none') {
+            modalMedia.innerHTML = `
+              <img
+                src="${image.getAttribute("src")}"
+                alt="${image.getAttribute("alt")}"
+                style="width: 100%; border-radius: 12px; display: block;"
+              />
+            `;
+          } else {
+            modalMedia.innerHTML = `
+              <div class="modal-media-fallback">
+                <span>${title}</span>
+              </div>
+            `;
+          }
+        }
+
+        modal.hidden = false;
+        document.body.style.overflow = "hidden";
+      });
+    });
+
+    closeModalButtons.forEach((button) => {
+      button.addEventListener("click", closeModal);
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !modal.hidden) {
+        closeModal();
+      }
+    });
+
+    function closeModal() {
+      modal.hidden = true;
+      modalMedia.innerHTML = "";
+      document.body.style.overflow = "";
+    }
+
+    let snakeGameInterval = null;
+    function startSnakeGame() {
+      const canvas = document.getElementById("snake-canvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      const scoreEl = document.getElementById("game-score");
+      const highscoreEl = document.getElementById("game-highscore");
+      const startBtn = document.getElementById("btn-start");
+      
+      const gridCount = 20;
+      const gridSize = canvas.width / gridCount;
+      
+      let snake = [];
+      let direction = { x: 1, y: 0 };
+      let nextDirection = { x: 1, y: 0 };
+      let food = { x: 0, y: 0 };
+      let score = 0;
+      let highScore = localStorage.getItem("snakeHighScore") || 0;
+      let gameActive = false;
+      let baseSpeed = 110;
+      
+      highscoreEl.textContent = highScore;
+      
+      function resetGame() {
+        snake = [
+          { x: 10, y: 10 },
+          { x: 9, y: 10 },
+          { x: 8, y: 10 }
+        ];
+        direction = { x: 1, y: 0 };
+        nextDirection = { x: 1, y: 0 };
+        score = 0;
+        scoreEl.textContent = score;
+        spawnFood();
+        gameActive = true;
+        if (snakeGameInterval) clearInterval(snakeGameInterval);
+        snakeGameInterval = setInterval(gameTick, baseSpeed);
+      }
+      
+      function spawnFood() {
+        let valid = false;
+        while (!valid) {
+          food.x = Math.floor(Math.random() * gridCount);
+          food.y = Math.floor(Math.random() * gridCount);
+          valid = true;
+          for (let cell of snake) {
+            if (cell.x === food.x && cell.y === food.y) {
+              valid = false;
+              break;
+            }
+          }
+        }
+      }
+      
+      function gameTick() {
+        if (!gameActive) return;
+        
+        direction = nextDirection;
+        const head = { x: snake[0].x + direction.x, y: snake[0].y + direction.y };
+        
+        if (head.x < 0 || head.x >= gridCount || head.y < 0 || head.y >= gridCount) {
+          gameOver();
+          return;
+        }
+        
+        for (let cell of snake) {
+          if (cell.x === head.x && cell.y === head.y) {
+            gameOver();
+            return;
+          }
+        }
+        
+        snake.unshift(head);
+        
+        if (head.x === food.x && head.y === food.y) {
+          score++;
+          scoreEl.textContent = score;
+          if (score > highScore) {
+            highScore = score;
+            localStorage.setItem("snakeHighScore", highScore);
+            highscoreEl.textContent = highScore;
+          }
+          spawnFood();
+        } else {
+          snake.pop();
+        }
+        
+        draw();
+      }
+      
+      function draw() {
+        ctx.fillStyle = "#07030c";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        
+        ctx.strokeStyle = "rgba(168, 85, 247, 0.05)";
+        ctx.lineWidth = 1;
+        for (let i = 0; i <= gridCount; i++) {
+          ctx.beginPath();
+          ctx.moveTo(i * gridSize, 0);
+          ctx.lineTo(i * gridSize, canvas.height);
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(0, i * gridSize);
+          ctx.lineTo(canvas.width, i * gridSize);
+          ctx.stroke();
+        }
+        
+        ctx.shadowBlur = 10;
+        ctx.shadowColor = "#fb7185";
+        ctx.fillStyle = "#fb7185";
+        ctx.beginPath();
+        ctx.arc(food.x * gridSize + gridSize/2, food.y * gridSize + gridSize/2, gridSize/2.5, 0, Math.PI * 2);
+        ctx.fill();
+        
+        snake.forEach((cell, index) => {
+          const hue = (index * 15) % 360;
+          ctx.fillStyle = `hsl(${hue}, 90%, 65%)`;
+          ctx.shadowColor = `hsl(${hue}, 90%, 65%)`;
+          ctx.shadowBlur = index === 0 ? 12 : 5;
+          
+          ctx.beginPath();
+          const x = cell.x * gridSize + 1;
+          const y = cell.y * gridSize + 1;
+          const size = gridSize - 2;
+          const radius = index === 0 ? 5 : 3;
+          ctx.roundRect ? ctx.roundRect(x, y, size, size, radius) : ctx.rect(x, y, size, size);
+          ctx.fill();
+        });
+        
+        ctx.shadowBlur = 0;
+      }
+      
+      function gameOver() {
+        gameActive = false;
+        if (snakeGameInterval) clearInterval(snakeGameInterval);
+        
+        ctx.fillStyle = "rgba(7, 3, 12, 0.8)";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        
+        ctx.font = "bold 2rem 'Plus Jakarta Sans', sans-serif";
+        ctx.fillStyle = "#fb7185";
+        ctx.textAlign = "center";
+        ctx.shadowColor = "#fb7185";
+        ctx.shadowBlur = 15;
+        ctx.fillText("GAME OVER", canvas.width / 2, canvas.height / 2 - 10);
+        
+        ctx.font = "600 1rem 'Plus Jakarta Sans', sans-serif";
+        ctx.fillStyle = "#faf8fc";
+        ctx.shadowBlur = 0;
+        ctx.fillText("Press Start to try again!", canvas.width / 2, canvas.height / 2 + 30);
+      }
+      
+      function handleKeyDown(e) {
+        if (!gameActive) return;
+        const key = e.key;
+        if ((key === "ArrowUp" || key === "w" || key === "W") && direction.y !== 1) {
+          nextDirection = { x: 0, y: -1 };
+          e.preventDefault();
+        } else if ((key === "ArrowDown" || key === "s" || key === "S") && direction.y !== -1) {
+          nextDirection = { x: 0, y: 1 };
+          e.preventDefault();
+        } else if ((key === "ArrowLeft" || key === "a" || key === "A") && direction.x !== 1) {
+          nextDirection = { x: -1, y: 0 };
+          e.preventDefault();
+        } else if ((key === "ArrowRight" || key === "d" || key === "D") && direction.x !== -1) {
+          nextDirection = { x: 1, y: 0 };
+          e.preventDefault();
+        }
+      }
+      
+      window.addEventListener("keydown", handleKeyDown);
+      
+      let touchStartX = 0;
+      let touchStartY = 0;
+      canvas.addEventListener("touchstart", (e) => {
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+        e.preventDefault();
+      }, { passive: false });
+      
+      canvas.addEventListener("touchmove", (e) => {
+        if (!gameActive) return;
+        e.preventDefault();
+      }, { passive: false });
+      
+      canvas.addEventListener("touchend", (e) => {
+        if (!gameActive) return;
+        const diffX = e.changedTouches[0].clientX - touchStartX;
+        const diffY = e.changedTouches[0].clientY - touchStartY;
+        
+        if (Math.abs(diffX) > Math.abs(diffY)) {
+          if (diffX > 30 && direction.x !== -1) {
+            nextDirection = { x: 1, y: 0 };
+          } else if (diffX < -30 && direction.x !== 1) {
+            nextDirection = { x: -1, y: 0 };
+          }
+        } else {
+          if (diffY > 30 && direction.y !== -1) {
+            nextDirection = { x: 0, y: 1 };
+          } else if (diffY < -30 && direction.y !== 1) {
+            nextDirection = { x: 0, y: -1 };
+          }
+        }
+        e.preventDefault();
+      }, { passive: false });
+      
+      startBtn.addEventListener("click", resetGame);
+      
+      ctx.fillStyle = "#07030c";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.font = "bold 1.5rem 'Plus Jakarta Sans', sans-serif";
+      ctx.fillStyle = "var(--accent-yellow)";
+      ctx.textAlign = "center";
+      ctx.fillText("NEON SNAKE", canvas.width / 2, canvas.height / 2 - 20);
+      
+      ctx.font = "500 0.95rem 'Plus Jakarta Sans', sans-serif";
+      ctx.fillStyle = "var(--text-soft)";
+      ctx.fillText("Click 'Start / Restart' to Play!", canvas.width / 2, canvas.height / 2 + 20);
+      
+      const closeModalBtns = document.querySelectorAll("[data-close-modal]");
+      function cleanup() {
+        gameActive = false;
+        if (snakeGameInterval) clearInterval(snakeGameInterval);
+        window.removeEventListener("keydown", handleKeyDown);
+      }
+      closeModalBtns.forEach(btn => btn.addEventListener("click", cleanup, { once: true }));
+      document.addEventListener("keydown", function escCleanup(e) {
+        if (e.key === "Escape") {
+          cleanup();
+          document.removeEventListener("keydown", escCleanup);
+        }
+      });
+    }
+  </script>
+</body>
+</html>
